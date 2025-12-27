@@ -1,0 +1,11 @@
+# Kingdom Clash - Environment Variables Template
+# Copy this to .env and customize
+
+POSTGRES_PASSWORD=CHANGE_THIS_SECURE_PASSWORD
+DATABASE_URL=postgresql://kingdom:CHANGE_THIS_SECURE_PASSWORD@postgres:5432/kingdom_clash?sslmode=disable
+PORT=3000
+REDIS_URL=redis://redis:6379
+JWT_SECRET=CHANGE_THIS_TO_SECURE_RANDOM_STRING
+VITE_API_URL=http://localhost:3000/api/v1
+
+
